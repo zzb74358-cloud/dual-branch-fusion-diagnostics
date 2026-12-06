@@ -1,0 +1,4 @@
+model,alpha_star_median_sd,alpha_star_max_sd,alpha_star_range_gt_0.05,G_sign_stable,N_mixed
+MixLinear,0.0125,0.0978,4/24,24/24,--
+TimeMixer,0.0828,0.1929,20/24,23/24,--
+DLinear,0.0073,0.0458,1/24,24/24,7/24

@@ -1,0 +1,9 @@
+name: dbd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy=1.23.5
+  - pytest
+# The model-specific collection scripts additionally need PyTorch; see
+# docs/ENVIRONMENT.md for the exact tested versions.

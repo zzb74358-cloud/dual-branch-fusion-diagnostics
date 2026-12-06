@@ -1,0 +1,28 @@
+--- a/exp/exp_main.py
++++ b/exp/exp_main.py
+@@ -1,6 +1,6 @@
+ from data_provider.data_factory import data_provider
+ from exp.exp_basic import Exp_Basic
+-from models import Informer, Autoformer, Transformer, DLinear, Linear, NLinear
++from models import Informer, Autoformer, Transformer, DLinear, DLinearAlpha, Linear, NLinear
+ from utils.tools import EarlyStopping, adjust_learning_rate, visual, test_params_flop
+ from utils.metrics import metric
+ 
+@@ -29,6 +29,7 @@
+             'Transformer': Transformer,
+             'Informer': Informer,
+             'DLinear': DLinear,
++            'DLinearAlpha': DLinearAlpha,
+             'NLinear': NLinear,
+             'Linear': Linear,
+         }
+--- a/run_longExp.py
++++ b/run_longExp.py
+@@ -15,6 +15,7 @@
+ # basic config
+ parser.add_argument('--is_training', type=int, required=True, default=1, help='status')
+ parser.add_argument('--seed', type=int, default=2021, help='random seed')
++parser.add_argument('--alpha', type=float, default=0.5, help='DLinearAlpha: out=2*[alpha*seasonal+(1-alpha)*trend]')
+ parser.add_argument('--train_only', type=bool, required=False, default=False, help='perform training on full input dataset without validation and testing')
+ parser.add_argument('--model_id', type=str, required=True, default='test', help='model id')
+ parser.add_argument('--model', type=str, required=True, default='Autoformer',

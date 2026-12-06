@@ -1,0 +1,4 @@
+model,inside,outside
+TimeMixer,9/24,15/24
+DLinear,15/24,9/24
+MixLinear,13/24,11/24

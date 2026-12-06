@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Generated figure files (regenerate with scripts/reproduce_main_figures.py)
+scripts/figures/*.pdf
+scripts/figures/*.png
+
+# Environments
+.venv/
+env/
+environment.lock.yml
+
+# Data and artifacts that must not be committed
+checkpoints/
+logs/
+*.pth
+*.pt
+*.npz
+*.npy
+dataset/
+data/raw/
+pred_capture/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large local files (keep the release under GitHub limits)
+*.zip
+*.tar.gz

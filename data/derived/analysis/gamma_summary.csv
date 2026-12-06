@@ -1,0 +1,13 @@
+arch,split,caliber,runs,gamma_median,run_flips,configs,config_flips,baseline_shared
+mixlinear,test,raw,144,1.0389,57/144,48,20/48,84/144
+mixlinear,test,centered,144,1.0378,57/144,48,20/48,84/144
+mixlinear,val,raw,144,1.0305,62/144,48,21/48,78/144
+mixlinear,val,centered,144,1.0305,62/144,48,21/48,78/144
+timemixer,test,raw,72,4.5259,0/72,24,0/24,72/72
+timemixer,test,centered,72,4.7505,0/72,24,0/24,72/72
+timemixer,val,raw,72,4.8761,0/72,24,0/24,72/72
+timemixer,val,centered,72,5.2091,0/72,24,0/24,72/72
+dlinear,test,raw,72,0.6253,43/72,24,14/24,0/72
+dlinear,test,centered,72,0.6817,51/72,24,17/24,0/72
+dlinear,val,raw,72,0.7119,37/72,24,12/24,14/72
+dlinear,val,centered,72,0.7273,34/72,24,11/24,17/72

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated paper."
+title: "Error Geometry and Identifiability of Scalar Fusion in Two-Branch Time-Series Forecasters"
+authors:
+  - family-names: "Wang"
+    given-names: "Hongbing"
+  - family-names: "Zhu"
+    given-names: "Zhibo"
+year: 2026
+journal: "IEEE Transactions on Signal Processing (under review)"
+# doi: ""  # placeholder until a DOI is assigned
